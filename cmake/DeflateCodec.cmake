@@ -26,6 +26,10 @@
 
 # ZLIB
 set(ZLIB_SUPPORT FALSE)
+option(zlib "use zlib (required for Deflate compression)" ON)
+if (zlib)
+    hunter_add_package(ZLIB)
+endif()
 find_package(ZLIB)
 option(zlib "use zlib (required for Deflate compression)" ${ZLIB_FOUND})
 if(zlib AND ZLIB_FOUND)
