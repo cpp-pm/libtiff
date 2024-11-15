@@ -29,6 +29,12 @@ cmake_minimum_required(VERSION 3.9.0)
 # Default policy is from 3.9.0
 cmake_policy(VERSION 3.9.0)
 
+include(cmake/HunterGate.cmake)
+HunterGate(
+    URL "https://github.com/cpp-pm/hunter/archive/v0.26.2.tar.gz"
+    SHA1 "5c250397da8ad155e84803971232df748423be5a"
+)
+
 # Find CMake modules in cmake/
 list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_LIST_DIR}/cmake")
 
