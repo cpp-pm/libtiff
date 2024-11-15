@@ -26,8 +26,16 @@
 
 # liblzma2
 set(LZMA_SUPPORT FALSE)
+if (lzma)
+    hunter_add_package(lzma)
+    find_package(lzma CONFIG REQUIRED)
+    if (NOT TARGET liblzma::liblzma)
+        add_library(liblzma::liblzma ALIAS lzma::lzma)
+    endif()
+    set(LIBLZMA_FOUND TRUE)
+    set(liblzma_FOUND TRUE)
+endif()
 find_package(liblzma)
-
 option(lzma "use liblzma (required for LZMA2 compression)" ${LIBLZMA_FOUND})
 if (lzma AND LIBLZMA_FOUND)
     set(LZMA_SUPPORT TRUE)
