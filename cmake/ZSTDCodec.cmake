@@ -28,6 +28,9 @@
 set(ZSTD_SUPPORT FALSE)
 set(ZSTD_USABLE FALSE)
 
+if (zstd)
+    hunter_add_package(zstd)
+endif()
 find_package(ZSTD)
 
 if(ZSTD_FOUND)
