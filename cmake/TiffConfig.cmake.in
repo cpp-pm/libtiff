@@ -8,6 +8,10 @@ if(NOT "@BUILD_SHARED_LIBS@")
     if (LIBDEFLATE_SUPPORT)
         find_dependency(libdeflate)
     endif()
+    set(LZMA_SUPPORT @LZMA_SUPPORT@)
+    if(LZMA_SUPPORT)
+        find_dependency(lzma)
+    endif()
     # TODO: import dependencies
 endif()
 
