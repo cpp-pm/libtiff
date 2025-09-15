@@ -48,7 +48,7 @@ target_link_libraries(ppm2tiff PRIVATE tiff tiff_port)
 
 add_executable(raw2tiff ../placeholder.h)
 target_sources(raw2tiff PRIVATE raw2tiff.c ${MSVC_RESOURCE_FILE})
-target_link_libraries(raw2tiff PRIVATE tiff tiff_port CMath::CMath)
+target_link_libraries(raw2tiff PRIVATE tiff tiff_port ${CMath_LIBRARIES})
 
 add_executable(rgb2ycbcr ../placeholder.h)
 target_sources(rgb2ycbcr PRIVATE rgb2ycbcr.c ${MSVC_RESOURCE_FILE})
@@ -56,7 +56,7 @@ target_link_libraries(rgb2ycbcr PRIVATE tiff tiff_port)
 
 add_executable(thumbnail ../placeholder.h)
 target_sources(thumbnail PRIVATE thumbnail.c ${MSVC_RESOURCE_FILE})
-target_link_libraries(thumbnail PRIVATE tiff tiff_port CMath::CMath)
+target_link_libraries(thumbnail PRIVATE tiff tiff_port ${CMath_LIBRARIES})
 
 add_executable(tiff2bw ../placeholder.h)
 target_sources(tiff2bw PRIVATE tiff2bw.c ${MSVC_RESOURCE_FILE})
@@ -68,7 +68,7 @@ target_link_libraries(tiff2pdf PRIVATE tiff tiff_port)
 
 add_executable(tiff2ps ../placeholder.h)
 target_sources(tiff2ps PRIVATE tiff2ps.c ${MSVC_RESOURCE_FILE})
-target_link_libraries(tiff2ps PRIVATE tiff tiff_port CMath::CMath)
+target_link_libraries(tiff2ps PRIVATE tiff tiff_port ${CMath_LIBRARIES})
 
 add_executable(tiff2rgba ../placeholder.h)
 target_sources(tiff2rgba PRIVATE tiff2rgba.c ${MSVC_RESOURCE_FILE})
@@ -84,7 +84,7 @@ target_link_libraries(tiffcp PRIVATE tiff tiff_port)
 
 add_executable(tiffcrop ../placeholder.h)
 target_sources(tiffcrop PRIVATE tiffcrop.c ${MSVC_RESOURCE_FILE})
-target_link_libraries(tiffcrop PRIVATE tiff tiff_port CMath::CMath)
+target_link_libraries(tiffcrop PRIVATE tiff tiff_port ${CMath_LIBRARIES})
 
 add_executable(tiffdither ../placeholder.h)
 target_sources(tiffdither PRIVATE tiffdither.c ${MSVC_RESOURCE_FILE})
