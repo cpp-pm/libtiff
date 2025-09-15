@@ -12,6 +12,10 @@ if(NOT "@BUILD_SHARED_LIBS@")
     if(LZMA_SUPPORT)
         find_dependency(lzma)
     endif()
+    set(ZSTD_SUPPORT @ZSTD_SUPPORT@)
+    if (ZSTD_SUPPORT)
+        find_dependency(ZSTD)
+    endif()
     # TODO: import dependencies
 endif()
 
