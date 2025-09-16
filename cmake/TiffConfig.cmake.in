@@ -1,5 +1,9 @@
 if(NOT "@BUILD_SHARED_LIBS@")
     include(CMakeFindDependencyMacro)
+    set(ZLIB_SUPPORT @ZLIB_SUPPORT@)
+    if(ZLIB_SUPPORT)
+        find_dependency(ZLIB)
+    endif()
     # TODO: import dependencies
 endif()
 
