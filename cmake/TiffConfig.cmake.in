@@ -4,6 +4,10 @@ if(NOT "@BUILD_SHARED_LIBS@")
     if(ZLIB_SUPPORT)
         find_dependency(ZLIB)
     endif()
+    set(LIBDEFLATE_SUPPORT @LIBDEFLATE_SUPPORT@)
+    if (LIBDEFLATE_SUPPORT)
+        find_dependency(libdeflate)
+    endif()
     # TODO: import dependencies
 endif()
 
